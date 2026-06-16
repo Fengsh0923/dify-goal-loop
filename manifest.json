@@ -1,0 +1,29 @@
+{
+  "name": "dify-goal-loop",
+  "version": "0.1.0",
+  "owner": "dify-goal-loop",
+  "updated_at": "2026-06-16",
+  "status": "local",
+  "maturity_tier": "production-lite",
+  "lifecycle_stage": "skill",
+  "context_budget_tier": "light",
+  "review_cadence": "monthly",
+  "target_platforms": [
+    "openai",
+    "claude",
+    "generic",
+    "agent-skills-compatible"
+  ],
+  "outputs": [
+    "dify-goal-command",
+    "nine-element-goal",
+    "node-pipeline-spec",
+    "variable-contract",
+    "error-handling-policy",
+    "layered-test-plan",
+    "alignment-interview",
+    "goal-command-lint"
+  ],
+  "forked_from": "n8n-goal-loop by buluslan (https://github.com/buluslan/n8n-goal-loop), which forks qiaomu-goal-meta-skill by 向阳乔木 (https://github.com/joeseesun). MIT.",
+  "copyright": "Copyright (c) 2026 dify-goal-loop contributors"
+}

@@ -1,0 +1,24 @@
+interface:
+  display_name: "Dify Goal Loop"
+  short_description: "Turn a Dify application need into a nine-element /goal (with node pipeline, variable contract, error handling, layered test) via a short alignment interview."
+  default_prompt: "Use $dify-goal-loop to turn this Dify app need into a strong /goal command. Run the four-layer alignment interview first (goal & deliverable, app type & node pipeline, selection, red lines), then output the nine-element goal. If I use Chinese, keep the command prefix as /goal and first provide 推荐执行版（中文，可直接复制）, then an English-compatible mirror. Auto-fill variable contract, error handling, constraints, verification, iteration, completion, pause from standard Dify best practice; ask me only about goal, app type, node pipeline, generic-category selection, and red lines. Separate single-node debug from end-to-end published-API test; workflow run 200 OK alone is not completion proof."
+compatibility:
+  canonical_format: "agent-skills"
+  adapter_targets:
+    - "openai"
+    - "claude"
+    - "generic"
+  activation:
+    mode: "manual"
+    paths: []
+  execution:
+    context: "inline"
+    shell: "bash"
+  trust:
+    source_tier: "local"
+    remote_inline_execution: "forbid"
+    remote_metadata_policy: "allow-metadata-only"
+  degradation:
+    openai: "drafts a nine-element Dify /goal from the alignment interview"
+    claude: "drafts a nine-element agent goal for Dify application work"
+    generic: "uses the canonical nine-element template and runs the four-layer interview when needed"
